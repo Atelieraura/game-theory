@@ -1,0 +1,19 @@
+{
+  "name": "نظریه بازی‌ها",
+  "short_name": "نظریه بازی‌ها",
+  "description": "راهنمای تصویریِ نظریه بازی‌ها؛ هر مبحث، چهار صفحه.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e6e3da",
+  "theme_color": "#e6e3da",
+  "categories": ["books", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
