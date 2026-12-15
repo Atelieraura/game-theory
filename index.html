@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="paper">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>نظریه بازی‌ها</title>
+  <meta name="description" content="راهنمای تصویریِ نظریه بازی‌ها به زبان ساده؛ هر مبحث در چهار صفحه. کتاب فارسی با نسخه‌ی EPUB و PDF چاپی." />
+  <meta name="theme-color" content="#e6e3da" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="نظریه بازی‌ها" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta property="og:type" content="book" />
+  <meta property="og:locale" content="fa_IR" />
+  <meta property="og:title" content="نظریه بازی‌ها" />
+  <meta property="og:description" content="هر مبحث، چهار صفحه." />
+  <meta property="og:image" content="https://atelieraura.github.io/game-theory/og.png" />
+  <meta property="og:url" content="https://atelieraura.github.io/game-theory/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preload" href="fonts/Vazirmatn-Medium.woff" as="font" type="font/woff" crossorigin />
+  <link rel="preload" href="fonts/Vazirmatn-ExtraBold.woff" as="font" type="font/woff" crossorigin />
+  <script>
+    /* apply the saved theme before first paint */
+    try {
+      var s = JSON.parse(localStorage.getItem("gt:settings:v1") || "null");
+      var t = s && s.theme ? s.theme : (matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "paper");
+      document.documentElement.dataset.theme = t;
+      document.querySelector('meta[name="theme-color"]').content = { paper: "#e6e3da", white: "#fbfaf7", night: "#0d1013" }[t];
+    } catch (e) {}
+  </script>
+  <!--ASSETS_CSS-->
+</head>
+<body>
+  <div id="root"></div>
+  <noscript>برای خواندن این کتاب به جاوااسکریپت نیاز است. نسخه‌های EPUB و PDF را از <a href="downloads/game-theory.epub">اینجا</a> بگیرید.</noscript>
+  <!--ASSETS_JS-->
+</body>
+</html>

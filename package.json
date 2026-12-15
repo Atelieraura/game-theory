@@ -1,0 +1,40 @@
+{
+  "name": "game-theory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "نظریه بازی‌ها — a Farsi, right-to-left book app (PWA) with EPUB and print-PDF editions",
+  "scripts": {
+    "dev": "tsx scripts/dev.ts",
+    "build": "tsx scripts/build.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "validate": "tsx scripts/validate-content.ts",
+    "import:html": "tsx scripts/import-html.ts",
+    "build:downloads": "tsx scripts/build-epub.ts && tsx scripts/build-print-pdf.ts",
+    "build:assets": "tsx scripts/build-assets.ts",
+    "check": "npm run validate && npm test"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "^0.25.0",
+    "jszip": "^3.10.1",
+    "playwright": "^1.50.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "homepage": "https://atelieraura.github.io/game-theory/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Atelieraura/game-theory.git"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
