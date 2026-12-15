@@ -1,0 +1,78 @@
+/*
+  Design tokens — Atelier Aura, Swiss edition.
+  Principles: one typeface (Vazirmatn), hierarchy by weight and size, a strict 4px grid,
+  hairline rules instead of boxes, one accent colour used only for emphasis, generous asymmetric whitespace.
+*/
+@font-face { font-family: "Vazirmatn"; font-weight: 400; font-display: swap; src: url("../fonts/Vazirmatn-Regular.woff") format("woff"); }
+@font-face { font-family: "Vazirmatn"; font-weight: 500; font-display: swap; src: url("../fonts/Vazirmatn-Medium.woff") format("woff"); }
+@font-face { font-family: "Vazirmatn"; font-weight: 600; font-display: swap; src: url("../fonts/Vazirmatn-SemiBold.woff") format("woff"); }
+@font-face { font-family: "Vazirmatn"; font-weight: 700; font-display: swap; src: url("../fonts/Vazirmatn-Bold.woff") format("woff"); }
+@font-face { font-family: "Vazirmatn"; font-weight: 800; font-display: swap; src: url("../fonts/Vazirmatn-ExtraBold.woff") format("woff"); }
+
+:root {
+  /* palette */
+  --void: #08090b;
+  --charcoal: #0d1013;
+  --bone: #e6e3da;
+  --bone-2: #dcd9cf;
+  --bone-3: #d0cdc2;
+  --diamond: #94bcd8;
+  --diamond-ink: #4a6a84;
+
+  /* type */
+  --font: "Vazirmatn", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fs-0: 0.8125rem;  /* 13 caption */
+  --fs-1: 0.9375rem;  /* 15 body small */
+  --fs-2: 1.0625rem;  /* 17 body */
+  --fs-3: 1.25rem;    /* 20 */
+  --fs-4: 1.75rem;    /* 28 */
+  --fs-5: 2.75rem;    /* 44 */
+  --fs-6: clamp(3rem, 14vw, 4.75rem); /* display */
+
+  /* space (4px grid) */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px;
+  --radius: 2px;
+  --gutter: 20px;
+  --col: 640px;
+
+  /* motion */
+  --ease: cubic-bezier(0.22, 0.8, 0.28, 1);
+  --t-fast: 160ms;
+  --t-sheet: 320ms;
+
+  /* theme defaults = paper */
+  --bg: var(--bone);
+  --bg-raised: #efede6;
+  --fg: var(--void);
+  --fg-2: #3f474c;
+  --fg-3: #586065;
+  --accent: var(--diamond-ink);
+  --ink-rgb: 8 9 11;
+  --accent-rgb: 74 106 132;
+  --hairline: rgb(var(--ink-rgb) / 0.14);
+  --hairline-strong: rgb(var(--ink-rgb) / 0.32);
+  --surface: rgb(var(--ink-rgb) / 0.035);
+  --light: 0.55;
+  --shadow: 0 1px 0 rgb(var(--ink-rgb) / 0.06), 0 18px 40px -18px rgb(var(--ink-rgb) / 0.35);
+  color-scheme: light;
+}
+
+:root[data-theme="white"] {
+  --bg: #fbfaf7;
+  --bg-raised: #ffffff;
+  --light: 0;
+}
+
+:root[data-theme="night"] {
+  --bg: var(--charcoal);
+  --bg-raised: #14181c;
+  --fg: var(--bone);
+  --fg-2: #b4b7b1;
+  --fg-3: #8a9296;
+  --accent: var(--diamond);
+  --ink-rgb: 230 227 218;
+  --accent-rgb: 148 188 216;
+  --light: 0;
+  --shadow: 0 1px 0 rgb(0 0 0 / 0.4), 0 18px 40px -18px rgb(0 0 0 / 0.8);
+  color-scheme: dark;
+}
