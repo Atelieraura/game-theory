@@ -1,0 +1,16 @@
+{
+  "id": "game-theory",
+  "titleFa": "نظریه بازی‌ها",
+  "titleEn": "Game Theory",
+  "subtitleFa": "هر مبحث، چهار صفحه",
+  "descriptionFa": "راهنمای تصویریِ نظریه بازی‌ها به زبان ساده: از معمای زندانی تا تعادل نش. هر مبحث در چهار صفحه‌ی کوتاه، با مثال‌هایی از زندگی روزمره.",
+  "author": "Atelier Aura",
+  "repository": "https://github.com/Atelieraura/game-theory",
+  "version": "1.0.0",
+  "parts": [
+    { "id": "begin", "titleFa": "آغاز", "titleEn": "Foundations", "from": 1, "to": 12 },
+    { "id": "concepts", "titleFa": "مفاهیم کلیدی", "titleEn": "Key Concepts", "from": 13, "to": 26 },
+    { "id": "classics", "titleFa": "بازی‌های کلاسیک", "titleEn": "Classic Games", "from": 27, "to": 49 },
+    { "id": "beyond", "titleFa": "فراتر از پایه", "titleEn": "Beyond the Basics", "from": 50, "to": 9999 }
+  ]
+}
